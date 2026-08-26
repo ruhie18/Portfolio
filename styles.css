@@ -354,6 +354,21 @@ footer {
   height: 800px;
   border: 0;
 }
+.churn-project {
+  grid-column: 1 / -1;
+}
+
+.churn-gallery {
+  margin-top: 24px;
+}
+
+.churn-gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+  border: 1px solid #deded8;
+}
 @media (max-width: 760px) {
   .nav {
     padding: 16px 20px;
